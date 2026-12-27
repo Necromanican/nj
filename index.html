@@ -57,7 +57,8 @@
 
 <header class="hero" id="home">
   <div class="wrap">
-   
+    <!-- YOUR PHOTO: save your picture next to this file as "photo.jpg" (or change the src below to your file name or image URL).
+         A square image of at least 300 x 300 px works best. If the file is missing, the "NS" initials show instead. -->
     <div class="photo">
       <span class="initials" aria-hidden="true">NS</span>
       <img src="assets/img/res-photo-sm.jpg" alt="Photo of Noelo John V. Silava" width="144" height="144" onerror="this.remove()">
@@ -82,11 +83,11 @@
       </div>
       <div class="skill-card" style="--c1:#ff9f0a;--c2:#ff375f;--tint:rgba(255,159,10,.18)">
         <div class="skill-head"><span class="skill-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span><h3>Tools</h3></div>
-        <ul class="tags"><li>Hardware and software repair</li><li>Microsoft Office</li><li>Figma</li><li>Github</li><li>Adobe Products</li></ul>
+        <ul class="tags"><li>Adobe Photoshop</li><li>Adobe XD</li><li>Figma prototyping</li><li>Visual Studio</li><li>Microsoft Office</li></ul>
       </div>
       <div class="skill-card" style="--c1:#30d158;--c2:#00b8a9;--tint:rgba(48,209,88,.16)">
         <div class="skill-head"><span class="skill-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span><h3>Knowledge</h3></div>
-        <ul class="tags"><li>HTML5</li><li>CSS3</li><li>jQuery</li><li>SQL</li><li>UI and UX</li><li>SEO</li></ul>
+        <ul class="tags"><li>HTML5</li><li>CSS3</li><li>jQuery</li><li>SQL</li><li>UI and UX</li><li>SEO</li><li>Hardware and software repair</li></ul>
       </div>
     </div>
   </div>
@@ -97,79 +98,100 @@
     <h2>Experience</h2>
     <div class="jobs">
 
-      <article class="job" style="--c1:#0a84ff;--c2:#5e5ce6">
+      <article class="job" data-modal style="--c1:#0a84ff;--c2:#5e5ce6">
         <div class="job-head">
-          <div class="job-title"><h3>Front-end web developer</h3><p class="org">NaviCode Software</p></div>
-          <div class="when"><strong>2018 – 2026</strong><span>From November 2018</span></div>
+          <div class="job-title"><h3 data-modal-title><button class="job-open" type="button" aria-haspopup="dialog">Front-end web developer</button></h3><p class="org" data-modal-subtitle>NaviCode Software</p></div>
+          <div class="when" data-modal-meta><strong>2018 – 2026</strong><span>From November 2018</span></div>
         </div>
         <ul class="links">
             <li><a href="https://www.navicodesoftware.com/">navicodesoftware.com</a></li>
             <li><a href="https://www.lbcexpress.com/">LBC Express (2018-2025)</a></li>
+          </ul>
+              <div class="job-details" data-modal-body hidden>
+          <ul>
             <li>Managed and updated website content for NaviCode Software and its clients, ensuring accurate, relevant, and well-organized information.</li>
             <li>Created and implemented UI/UX designs, website layouts, and front-end interfaces to improve usability, navigation, visual consistency, and overall user experience.</li>
             <li>Implemented SEO best practices, including website structure optimization, metadata improvements, content optimization, and search engine accessibility to enhance organic visibility.</li>
           </ul>
+        </div>
       </article>
 
-      <article class="job" style="--c1:#30d158;--c2:#00b8a9">
+      <article class="job" data-modal style="--c1:#30d158;--c2:#00b8a9">
         <div class="job-head">
-          <div class="job-title"><h3>Front-end web developer</h3><p class="org">Atshell Enterprise Partners Co.</p></div>
-          <div class="when"><strong>2015 – 2018</strong><span>From October 2015</span></div>
+          <div class="job-title"><h3 data-modal-title><button class="job-open" type="button" aria-haspopup="dialog">Front-end web developer</button></h3><p class="org" data-modal-subtitle>Atshell Enterprise Partners Co.</p></div>
+          <div class="when" data-modal-meta><strong>2015 – 2018</strong><span>From October 2015</span></div>
         </div>
         <ul class="links">
             <li><a href="http://www.pendragonvet.com/">pendragonvet.com</a></li>
-            <li><a href="http://www.manresaschool.edu.ph/">manresaschool.edu.ph</a></li>
             <li><a href="http://www.solidvideo.com/">solidvideo.com</a></li>
             <li><a href="http://atshellpartners.com/">atshellpartners.com</a></li>
+            <li><a href="http://www.manresaschool.edu.ph/">manresaschool.edu.ph</a></li>
+          </ul>
+              <div class="job-details" data-modal-body hidden>
+          <ul>
             <li>Performed ongoing website maintenance, troubleshooting, and front-end enhancements to ensure functionality, performance, and reliability.</li>
             <li>Designed, developed, and maintained the company's official website, ensuring a professional, user-friendly, and responsive online presence.</li>
-            
           </ul>
+        </div>
       </article>
 
-      <article class="job" style="--c1:#ff9f0a;--c2:#ff375f">
+      <article class="job" data-modal style="--c1:#ff9f0a;--c2:#ff375f">
         <div class="job-head">
-          <div class="job-title"><h3>Front-end web developer</h3><p class="org">Comworks Inc <small>(transferred from Pay PhilExchange to the main company)</small></p></div>
-          <div class="when"><strong>2013 – 2015</strong><span>Nov 25, 2013 – Oct 7, 2015</span></div>
+          <div class="job-title"><h3 data-modal-title><button class="job-open" type="button" aria-haspopup="dialog">Front-end web developer</button></h3><p class="org" data-modal-subtitle>Comworks Inc <small>(transferred from Pay PhilExchange to the main company)</small></p></div>
+          <div class="when" data-modal-meta><strong>2013 – 2015</strong><span>Nov 25, 2013 – Oct 7, 2015</span></div>
         </div>
         <ul class="links">
-            <li><a href="https://www.comworks-inc.com/">https://comworks-inc.com/</a></li>
+            <li><a href="http://main.comworks-inc.com/">main.comworks-inc.com</a></li>
+            <li><a href="http://database.comworks-inc.com">database.comworks-inc.com</a></li>
+            <li><a href="http://halo.surebetventures.com">halo.surebetventures.com</a></li>
+            <li><a href="http://halo.comworks-inc.com">halo.comworks-inc.com</a></li>
+          </ul>
+              <div class="job-details" data-modal-body hidden>
+          <ul>
             <li>Contributed to the development, maintenance, and continuous improvement of Comworks Inc.'s corporate websites and other affiliated web platforms.</li>
             <li>Assisted in developing and maintaining multiple websites, ensuring functionality, usability, and a consistent online presence across the company's digital platforms.</li>
             <li>Managed, updated, and maintained website content to ensure information remained accurate, relevant, organized, and aligned with company branding and business requirements.</li>
           </ul>
+        </div>
       </article>
 
-      <article class="job" style="--c1:#bf5af2;--c2:#ff375f">
+      <article class="job" data-modal style="--c1:#bf5af2;--c2:#ff375f">
         <div class="job-head">
-          <div class="job-title"><h3>Front-end web developer</h3><p class="org">Pay PhilExchange</p></div>
-          <div class="when"><strong>2013</strong><span>Sep 30 – Nov 25, 2013</span></div>
+          <div class="job-title"><h3 data-modal-title><button class="job-open" type="button" aria-haspopup="dialog">Front-end web developer</button></h3><p class="org" data-modal-subtitle>Pay PhilExchange</p></div>
+          <div class="when" data-modal-meta><strong>2013</strong><span>Sep 30 – Nov 25, 2013</span></div>
         </div>
         <ul>
-            <li><a href="https://pay-philexchange-inc.com.ph/">payphilexchangeinc.com</a></li>
+            <li>Web development for <a href="https://pay-philexchange-inc.com.ph/">payphilexchangeinc.com</a></li>
+          </ul>
+              <div class="job-details" data-modal-body hidden>
+          <ul>
             <li>Designed, developed, and maintained the company's official website, ensuring a professional, user-friendly, and responsive online presence.</li>
             <li>Created and implemented website layout designs, page structures, and visual elements to enhance user experience, usability, and overall website presentation.</li>
             <li>Improved website layouts, styling, and content organization to enhance accessibility, readability, and navigation across different devices.</li>
           </ul>
+        </div>
       </article>
 
-      <article class="job" style="--c1:#bf5af2;--c2:#ff375f">
+      <article class="job" style="--c1:#bf5af2;--c2:#ff375f; cursor: default;">
         <div class="job-head">
-          <div class="job-title"><h3>NOC (Network Operation Center) associate</h3><p class="org">Pay PhilExchange</p></div>
+          <div class="job-title">
+            <h3>NOC (Network Operation Center) associate</h3><p class="org">Pay PhilExchange</p></div>
           <div class="when"><strong>2013</strong><span>Jul 11 – Sep 30, 2013</span></div>
         </div>
         <ul>
-            <li>Monitored critical network elements and infrastructure to ensure network stability, system availability, and operational reliability.</li>
+<li>Monitored critical network elements and infrastructure to ensure network stability, system availability, and operational reliability.</li>
             <li>Supported daily Network Operations Center (NOC) activities by ensuring efficient monitoring, data handling, and coordination of technical operations.</li>
             <li>Assisted in identifying, investigating, and reporting network-related issues, system errors, and connectivity concerns to facilitate timely resolution.</li>
             <li>Retrieved, updated, and managed server data using HyperTerminal and SQL-based tools to support operational requirements and data accuracy.</li>
             <li>Conducted routine system checks and monitoring activities to support uninterrupted network operations and maintain service performance.</li>
           </ul>
+            
       </article>
 
-      <article class="job" style="--c1:#64d2ff;--c2:#0a84ff">
+      <article class="job" style="--c1:#64d2ff;--c2:#0a84ff; cursor: default;">
         <div class="job-head">
-          <div class="job-title"><h3>Web developer / tech support / encoder</h3><p class="org">DENR <small>(Department of Environment and Natural Resources)</small></p></div>
+          <div class="job-title"><h3>
+            Web developer / tech support / encoder</h3><p class="org">DENR <small>(Department of Environment and Natural Resources)</small></p></div>
           <div class="when"><strong>2012</strong><span>Oct 1 – Dec 28, 2012</span></div>
         </div>
         <ul>
@@ -251,11 +273,23 @@
   <div class="wrap">Noelo John V. Silava &middot; Front-end web developer</div>
 </footer>
 
+
+<dialog class="modal" id="modal" aria-labelledby="modal-title" aria-describedby="modal-sub">
+  <div class="modal-panel">
+    <button class="modal-close" type="button" aria-label="Close" data-modal-close>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-content" tabindex="-1" autofocus>
+      <div class="modal-meta" id="modal-meta"></div>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <p class="modal-sub" id="modal-sub"></p>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+</dialog>
+
 <script src="assets/js/jquery-3.7.1.min.js"></script>
 <script src="assets/js/home.js"></script>
-
-
-
 
 </body>
 </html>
